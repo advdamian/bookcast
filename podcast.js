@@ -6,7 +6,7 @@ const episoade = [
         descriere: "Un nou podcast, o nouă temă de discuție. Alexia și Bianca au discutat cu Rodica Nicoleta Constanda, profesoară și asistent de cercetare la Muzeul Cărții și Exilului Românesc din Craiova"
     },
     {
-        titlu: "Dialoguri Inspiraționale: MIRCEA MOGOȘEANU - Despre Teatru, de pe băncile școlii, până pe scena.",
+        titlu: "Dialoguri Inspiraționale: MIRCEA MOGOȘEANU - Despre teatru, de pe băncile școlii, până pe scenă.",
         youtubeId: "QxnBYsFLTek",
         data: "30 Mar 2026",
         descriere: "Efectiv am fost fascinați să aflăm de la actorul Mircea Mogoșeanu cum a plecat chiar de pe băncile școlii și a ajuns sub lumina reflectoarelor. Un episod plin de emoție!"
@@ -78,7 +78,7 @@ const episoade = [
         descriere: "Anxietatea ne apasă pe mulți dintre noi, iar noi am decis să nu o băgăm sub preș. Plecând de la o carte senzațională («Biblioteca de la miezul nopții»), am abordat acest subiect sensibil."
     },
     {
-        titlu: "Despre Bullying si Literatura | Podcast #1",
+        titlu: "Despre Bullying și Literatură | Podcast #1",
         youtubeId: "3FxQnVOzvvA",
         data: "30 Ian 2023",
         descriere: "Fenomenul de bullying ne privește pe toți. Împreună încercăm să tragem un semnal de alarmă și ne inspirăm de la eroii din viața reală și din cărți."

@@ -15,7 +15,7 @@ const ziare = [
         numar: "Ediția 12 - Apr 2026",
         linkCanva: "editia12.html",
         coperta: "/imagini/coperta12.jpeg",
-        descriere: "În acest număr inaugurăm activitatea redacției de cercetători cu două studii făcute în comunitate pe tema spațiillor verzi din curtea școlii de-a lungul timpului și a speciilor adaptate zonei, dar nu abandonăm nici interesul nostru, deja cunoscut pentru teatru și literatură, așa că găsiți aici cronici la spectacolul Hamlet de la Teatrul Național „Marin Sorescu” din Craiova, recenzii de carte și articole despre obiective istorice vizitate de noi. Lectură plăcută!❤️"
+        descriere: "În acest număr inaugurăm activitatea redacției de cercetători cu două studii făcute în comunitate pe tema spațiilor verzi din curtea școlii de-a lungul timpului și a speciilor adaptate zonei, dar nu abandonăm nici interesul nostru, deja cunoscut pentru teatru și literatură, așa că găsiți aici cronici la spectacolul Hamlet de la Teatrul Național „Marin Sorescu” din Craiova, recenzii de carte și articole despre obiective istorice vizitate de noi. Lectură plăcută!❤️"
     },
     {
         numar: "Ediția 11 - Mar 2026",
