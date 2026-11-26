@@ -1,5 +1,11 @@
 const ziare = [
     {
+        numar: "Ediție Specială - Oct 2026",
+        linkCanva: "editiespeciala1.html",
+        coperta: "/imagini/copertas1.jpeg",
+        descriere: "Ediția specială a ziarului Buzz, dedicată în întregime Festivalului de Teatru pentru Tineret PlaYouth. În această ediție, am explorat lumea fascinantă a teatrului și am descoperit povești captivante despre spectacolele prezentate la festival. De la interviuri cu actori și regizori, până la recenzii detaliate ale pieselor de teatru, această ediție oferă o perspectivă unică asupra artei teatrale și a impactului său asupra comunității."
+    },
+    {
         numar: "Ediția 13 - Mai 2026",
         linkCanva: "editia13.html",
         coperta: "/imagini/coperta13.jpeg",
